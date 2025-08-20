@@ -10,12 +10,12 @@ This repository contains daily reports documenting the completion of the TR-102.
 
 ## Hosted on GitHub Pages
 
-The repository is hosted on GitHub Pages and can be accessed via this link: [GitHub Pages site](https://srijansingh9.github.io/Training-102-Report/).
+The repository is hosted on GitHub Pages and can be accessed via this link: [GitHub Pages site](https://taran1085.github.io/taranjotkaur/).
 
 ## Contact
 
-For more information, you can reach out to me on [LinkedIn](https://www.linkedin.com/in/srijan-singh-559258255/).
+For more information, you can reach out to me on [LinkedIn](https://www.linkedin.com/in/taranjot-kaur-a44377375/).
 
 ---
 
-&copy; 2024 Srijan Singh
+&copy; 2025 Taranjot Kaur
